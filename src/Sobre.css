@@ -55,3 +55,14 @@
 .Botao button:hover{
     background: #D6E1FF;
 }
+@media (max-height: 700px) {
+    .Body-Sobre {
+        align-items: flex-start;
+    }
+
+    .Tela-Sobre{
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding: 20px;
+    }
+}

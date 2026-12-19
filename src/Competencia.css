@@ -41,3 +41,14 @@
 .Competencia-But button:hover{
     background: #D6E1FF;
 }
+@media (max-height: 700px) {
+    .Pagina-Comp {
+        align-items: flex-start;
+    }
+
+    .Tela-Comp {
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding: 20px;
+    }
+}

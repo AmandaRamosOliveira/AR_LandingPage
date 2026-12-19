@@ -8,7 +8,7 @@ body {
     min-height: 100vh;
     width: 100%;
     box-sizing: border-box;
-    padding: 50px;
+    padding: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -218,5 +218,27 @@ body {
     .App-botoes button {
         font-size: 14px;
         padding: 8px 4px;
+    }
+}
+@media (max-height: 800px) and (min-width: 651px) {
+    .home-layout {
+        gap: 35px;
+    }
+
+    .info-App {
+        padding: 20px;
+    }
+
+    .foto-perfil {
+        width: 170px;
+        height: 170px;
+    }
+
+    .info-App h1 {
+        margin: 12px 0;
+    }
+
+    .curriculo {
+        margin-top: 15px;
     }
 }
