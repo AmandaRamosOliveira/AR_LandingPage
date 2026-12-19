@@ -4,8 +4,8 @@ import financial from "./assets/Fianancial.png";
 import M3d from "./assets/M3d.png";
 import PPT from "./assets/PPT.png";
 import AdN from "./assets/AdivinheN.png";
-import IATexto from "./assets/IATexto.png"
-import chatFilme from "./assets/chatFilme.png"
+import IATexto from "./assets/IATexto.png";
+import chatFilme from "./assets/chatFilme.png";
 function Projetos() {
   const navigate = useNavigate();
   function abrirProjeto(linkProjeto) {
@@ -83,41 +83,43 @@ function Projetos() {
     },
   ];
   return (
-    <section className="Tela-Projeto">
-      <h1>Projetos</h1>
+    <div className="Body-Projeto">
+      <section className="Tela-Projeto">
+        <h1>Projetos</h1>
 
-      <div className="lista-projetos">
-        {projetos.map((projeto) => (
-          <div className="card-projeto" key={projeto.id}>
-            <img src={projeto.imagem} alt={projeto.nome} />
+        <div className="lista-projetos">
+          {projetos.map((projeto) => (
+            <div className="card-projeto" key={projeto.id}>
+              <img src={projeto.imagem} alt={projeto.nome} />
 
-            <h2>{projeto.nome}</h2>
-            <p>{projeto.objetivo}</p>
-            <h3>Tecnologias utilizadas:</h3>
-            <ul>
-              {projeto.tecnologias.map((tecnologia) => (
-                <li key={tecnologia}>{tecnologia}</li>
-              ))}
-            </ul>
-            <div className="links-projeto">
-              <a
-                href="#"
-                onClick={(e) => {
-                  e.preventDefault();
-                  abrirProjeto(projeto.linkProjeto);
-                }}
-              >
-                Ver projeto
-              </a>
-              <a href={projeto.linkGithub} target="_blank">
-                GitHub
-              </a>
+              <h2>{projeto.nome}</h2>
+              <p>{projeto.objetivo}</p>
+              <h3>Tecnologias utilizadas:</h3>
+              <ul>
+                {projeto.tecnologias.map((tecnologia) => (
+                  <li key={tecnologia}>{tecnologia}</li>
+                ))}
+              </ul>
+              <div className="links-projeto">
+                <a
+                  href="#"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    abrirProjeto(projeto.linkProjeto);
+                  }}
+                >
+                  Ver projeto
+                </a>
+                <a href={projeto.linkGithub} target="_blank">
+                  GitHub
+                </a>
+              </div>
             </div>
-          </div>
-        ))}
-      </div>
-      <button onClick={() => navigate("/")}>Voltar</button>
-    </section>
+          ))}
+        </div>
+        <button onClick={() => navigate("/")}>Voltar</button>
+      </section>
+    </div>
   );
 }
 

@@ -18,52 +18,88 @@ import { LuBrain } from "react-icons/lu";
 import { FaGraduationCap } from "react-icons/fa6";
 import { HiOutlineMail } from "react-icons/hi";
 
+
 function Home() {
   const navigate = useNavigate();
 
   return (
     <div id="App-body">
-      <div className="info-App">
-        <img src={Foto} alt="Foto da Amanda Ramos" className="foto-perfil" />
-        <h1>Amanda Ramos</h1>
+      <main className="home-layout">
 
-        <div className="App-botoes">
-          <button onClick={() => navigate("/sobre")}>
-            <IoPersonCircleOutline />
-            Sobre mim
-          </button>
+        <section className="apresentacao">
+          <span className="subtitulo">
+            PORTFÓLIO PROFISSIONAL
+          </span>
 
-          <button onClick={() => navigate("/competencia")}>
-            <LuBrain />
-            Competências
-          </button>
+          <h1>
+            Olá, eu sou <span>Amanda!</span>
+          </h1>
 
-          <button onClick={() => navigate("/projetos")}>
-            <IoCodeSlash />
-            Projetos
-          </button>
+          <h2>
+            Bem-vindo ao meu portfólio.
+          </h2>
 
-          <button onClick={() => navigate("/Formacao")}>
-            <FaGraduationCap />
-            Formação
-          </button>
+          <p>
+            Este espaço reúne minha trajetória acadêmica,
+            competências, projetos e conhecimentos.
+            Explore as seções e conheça um pouco mais
+            sobre meu desenvolvimento profissional.
+          </p>
 
-          <button onClick={() => navigate("/Cursos")}>
-            <IoBookOutline />
-            Cursos
-          </button>
+          <div className="texto-destaque">
+            <span>↓</span> Explore meu portfólio
+          </div>
+        </section>
 
-          <button onClick={() => navigate("/contato")}>
-            <HiOutlineMail />
-            Contato
-          </button>
-        </div>
-        <div className="curriculo">
-          <a href={Curriculo} target="_blank">
-            Ver currículo
-          </a>
-        </div>
-      </div>
+        <section className="info-App">
+          <img
+            src={Foto}
+            alt="Foto da Amanda Ramos"
+            className="foto-perfil"
+          />
+
+          <h1>Amanda Ramos</h1>
+
+          <div className="App-botoes">
+            <button onClick={() => navigate("/sobre")}>
+              <IoPersonCircleOutline />
+              Sobre mim
+            </button>
+
+            <button onClick={() => navigate("/competencia")}>
+              <LuBrain />
+              Competências
+            </button>
+
+            <button onClick={() => navigate("/projetos")}>
+              <IoCodeSlash />
+              Projetos
+            </button>
+
+            <button onClick={() => navigate("/Formacao")}>
+              <FaGraduationCap />
+              Formação
+            </button>
+
+            <button onClick={() => navigate("/Cursos")}>
+              <IoBookOutline />
+              Cursos
+            </button>
+
+            <button onClick={() => navigate("/contato")}>
+              <HiOutlineMail />
+              Contato
+            </button>
+          </div>
+
+          <div className="curriculo">
+            <a href={Curriculo} target="_blank" rel="noreferrer">
+              Ver currículo
+            </a>
+          </div>
+        </section>
+
+      </main>
     </div>
   );
 }

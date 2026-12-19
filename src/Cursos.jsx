@@ -55,34 +55,36 @@ function Cursos() {
     },
   ];
   return (
-    <div className="Tela-Cursos">
-      <h1>Cursos e Qualificações</h1>
-      <div className="Cursos">
-        {cursos.map((curso) => (
-          <div className="card-curso" key={curso.id}>
-            <h2>{curso.instituicao}</h2>
-            <h4>{curso.nome}</h4>
-            <p>{curso.data}</p>
-            <a
-              href={curso.certificado}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img
-                src={curso.imagem}
-                alt={`Certificado de ${curso.nome}`}
-                className="imagem-certificado"
-                loading="lazy"
-              />
-              <p className="texto-certificado">
-                Clique para visualizar o certificado
-              </p>
-            </a>
-          </div>
-        ))}
-      </div>
-      <div className="curso-but">
-        <button onClick={() => navigate("/")}>Voltar</button>
+    <div className="Body-Cursos">
+      <div className="Tela-Cursos">
+        <h1>Cursos e Qualificações</h1>
+        <div className="Cursos">
+          {cursos.map((curso) => (
+            <div className="card-curso" key={curso.id}>
+              <h2>{curso.instituicao}</h2>
+              <h4>{curso.nome}</h4>
+              <p>{curso.data}</p>
+              <a
+                href={curso.certificado}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src={curso.imagem}
+                  alt={`Certificado de ${curso.nome}`}
+                  className="imagem-certificado"
+                  loading="lazy"
+                />
+                <p className="texto-certificado">
+                  Clique para visualizar o certificado
+                </p>
+              </a>
+            </div>
+          ))}
+        </div>
+        <div className="curso-but">
+          <button onClick={() => navigate("/")}>Voltar</button>
+        </div>
       </div>
     </div>
   );
