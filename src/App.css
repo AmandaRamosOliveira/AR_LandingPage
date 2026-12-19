@@ -1,0 +1,104 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(75, 120, 255, 0.6), transparent 30%),
+      radial-gradient(circle at 85% 20%, rgba(165, 105, 255, 0.55), transparent 30%),
+      radial-gradient(circle at 50% 90%, rgba(80, 190, 255, 0.3), transparent 35%),
+      #171638;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.info-App a{
+    text-decoration: none;
+    color: black;
+}
+.info-App h1{
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    color: #202B50;
+    margin: 20px 0;
+}
+.info-App{
+    width: 100%;
+    max-width: 420px;
+    min-height: 380px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+}
+.curriculo {
+    margin-top: 25px;
+    text-decoration: none;
+    color: black;
+    background-color: #764ba262;
+    border-radius: 10px;
+}
+.curriculo a {
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    background: #E9EFFF;
+    color: #344A80;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.curriculo a:hover {
+    background: #D6E1FF;
+}
+.foto-perfil {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.App-botoes{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.App-botoes button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 65px;
+    border: 1px solid #D5E2FA;
+    border-radius: 12px;
+    background: #EFF5FF;
+    color: #263D75;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.App-botoes button:hover{
+    background: #DCE8FF;
+    border-color: #7899E8;
+    transform: translateY(-3px); 
+}
+@media (max-width:480px){
+    body {
+        padding: 15px;
+    }
+    .info-App{
+        padding: 20px;
+        border-radius: 12px;
+    }
+    .App-botoes {
+        gap: 8px;
+    }
+    .App-botoes button {
+        font-size: 14px;
+        padding: 8px 4px;
+    }
+}

@@ -1,0 +1,85 @@
+import "./App.css";
+import { useNavigate, Routes, Route } from "react-router-dom";
+import Curriculo from "./assets/Resume.pdf";
+import Foto from "./assets/Amanda.jpeg";
+import Contato from "./Contato";
+import Sobre from "./Sobre";
+import Competencias from "./Competencias";
+import Projetos from "./Projetos";
+import Formacao from "./Formacao";
+import Cursos from "./Cursos";
+import {
+  IoPersonCircleOutline,
+  IoCodeSlash,
+  IoBookOutline,
+} from "react-icons/io5";
+
+import { LuBrain } from "react-icons/lu";
+import { FaGraduationCap } from "react-icons/fa6";
+import { HiOutlineMail } from "react-icons/hi";
+
+function Home() {
+  const navigate = useNavigate();
+
+  return (
+    <div id="App-body">
+      <div className="info-App">
+        <img src={Foto} alt="Foto da Amanda Ramos" className="foto-perfil" />
+        <h1>Amanda Ramos</h1>
+
+        <div className="App-botoes">
+          <button onClick={() => navigate("/sobre")}>
+            <IoPersonCircleOutline />
+            Sobre mim
+          </button>
+
+          <button onClick={() => navigate("/competencia")}>
+            <LuBrain />
+            Competências
+          </button>
+
+          <button onClick={() => navigate("/projetos")}>
+            <IoCodeSlash />
+            Projetos
+          </button>
+
+          <button onClick={() => navigate("/Formacao")}>
+            <FaGraduationCap />
+            Formação
+          </button>
+
+          <button onClick={() => navigate("/Cursos")}>
+            <IoBookOutline />
+            Cursos
+          </button>
+
+          <button onClick={() => navigate("/contato")}>
+            <HiOutlineMail />
+            Contato
+          </button>
+        </div>
+        <div className="curriculo">
+          <a href={Curriculo} target="_blank">
+            Ver currículo
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/contato" element={<Contato />} />
+      <Route path="/sobre" element={<Sobre />} />
+      <Route path="/competencia" element={<Competencias />} />
+      <Route path="/projetos" element={<Projetos />} />
+      <Route path="Formacao" element={<Formacao />} />
+      <Route path="Cursos" element={<Cursos />} />
+    </Routes>
+  );
+}
+
+export default App;

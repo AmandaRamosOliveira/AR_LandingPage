@@ -1,0 +1,77 @@
+.Tela-Formacao{
+    width: 100%;
+    max-width: 420px;
+    min-height: 380px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+}
+.info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-header h3,
+.info-header h6 {
+    margin: 0;
+}
+
+.info-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-header h6 {
+    color: green;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.info-partP p {
+    margin-top: 8px;
+    text-align: left;
+}
+.info-partS h3{
+    margin-top: 30px;
+}
+.info-partT {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.info-partT p {
+    background-color: rgba(128, 128, 128, 0.377);
+    border-radius: 25px;
+    padding: 15px;
+    margin: 0;
+}
+
+.formacao-But button{
+    margin-top: 20px;
+    width: 100%;
+    min-height: 55px;
+    font-size: 16px;
+    cursor: pointer;    
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    background: #E9EFFF;
+    color: #344A80;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.formacao-But button:hover{
+    background: #D6E1FF;
+
+}
+@media (max-width: 600px) {
+    .info-partT {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,27 @@
+.Tela-Comp{
+    width: 100%;
+    max-width: 420px;
+    min-height: 380px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+}
+.Competencia-But button{
+    margin-top: 20px;
+    width: 100%;
+    min-height: 55px;
+    font-size: 16px;
+    cursor: pointer;    
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    background: #E9EFFF;
+    color: #344A80;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.Competencia-But button:hover{
+    background: #D6E1FF;
+}
