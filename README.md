@@ -46,7 +46,7 @@ Cada projeto apresenta seus objetivos, tecnologias utilizadas e links para acess
 
 ## 🌐 Acesse meu portfólio
 
-🔗 **[Visualizar Portfólio](COLOQUE_AQUI_O_LINK_DO_SEU_SITE)**
+🔗 **[Visualizar Portfólio](https://amandaramos.netlify.app/)**
 
 ## 📬 Contato
 
