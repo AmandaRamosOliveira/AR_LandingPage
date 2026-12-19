@@ -1,16 +1,59 @@
-# React + Vite
+# 👩‍💻 Portfólio | Amanda Ramos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bem-vindo(a) ao meu portfólio profissional!
 
-Currently, two official plugins are available:
+Este projeto foi desenvolvido com o objetivo de apresentar minha trajetória acadêmica, habilidades técnicas, conhecimentos e projetos desenvolvidos na área de Tecnologia da Informação.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Sobre mim
 
-## React Compiler
+Olá! Meu nome é Amanda Ramos, sou formada em **Análise e Desenvolvimento de Sistemas** e tenho interesse em desenvolvimento de software e tecnologia.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sou uma pessoa organizada, comunicativa e dedicada ao aprendizado contínuo. Gosto de transformar ideias em soluções práticas, explorar novas tecnologias e desenvolver projetos que contribuam para meu crescimento profissional.
 
-## Expanding the ESLint configuration
+Atualmente, busco oportunidades para aplicar meus conhecimentos, adquirir experiência e evoluir profissionalmente na área de tecnologia.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Tecnologias utilizadas
+
+As principais tecnologias utilizadas no desenvolvimento deste portfólio são:
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- React Icons
+- Bootstrap
+
+## 📂 Seções do portfólio
+
+O portfólio está organizado nas seguintes categorias:
+
+- **Sobre mim:** apresentação pessoal e profissional.
+- **Competências:** habilidades técnicas e conhecimentos.
+- **Projetos:** apresentação dos projetos desenvolvidos.
+- **Formação:** trajetória acadêmica.
+- **Cursos:** cursos complementares e certificados.
+- **Contato:** canais para contato e conexão profissional.
+
+## 💻 Projetos em destaque
+
+Entre os projetos apresentados, estão:
+
+- Sistema de Controle Financeiro.
+- Marcela 3D Apparel.
+
+Cada projeto apresenta seus objetivos, tecnologias utilizadas e links para acesso ao código-fonte ou à aplicação.
+
+## 🌐 Acesse meu portfólio
+
+🔗 **[Visualizar Portfólio](COLOQUE_AQUI_O_LINK_DO_SEU_SITE)**
+
+## 📬 Contato
+
+- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/amanda-ramos-oliveira-56814322b/)
+- GitHub: [Meu GitHub](https://github.com/AmandaRamosOliveira)
+- E-mail: amanda2377ramos@gmail.com
+
+---
+
+⭐ Obrigada por visitar meu portfólio! 
