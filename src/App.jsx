@@ -1,7 +1,7 @@
 import "./App.css";
 import { useNavigate, Routes, Route } from "react-router-dom";
 import Curriculo from "./assets/Resume.pdf";
-import Foto from "./assets/Amanda.jpeg";
+import Foto from "./assets/Amanda.png";
 import Contato from "./Contato";
 import Sobre from "./Sobre";
 import Competencias from "./Competencias";

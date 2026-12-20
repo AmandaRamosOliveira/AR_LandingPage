@@ -99,7 +99,7 @@ body {
     height: 220px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center;
+    object-position: center 30%;
 }
 
 .App-botoes {
