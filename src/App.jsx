@@ -18,32 +18,30 @@ import { LuBrain } from "react-icons/lu";
 import { FaGraduationCap } from "react-icons/fa6";
 import { HiOutlineMail } from "react-icons/hi";
 
-
 function Home() {
   const navigate = useNavigate();
-
+  alert(
+    "Largura da tela: " +
+      window.innerWidth +
+      "\nLargura física: " +
+      window.screen.width,
+  );
   return (
     <div id="App-body">
       <main className="home-layout">
-
         <section className="apresentacao">
-          <span className="subtitulo">
-            PORTFÓLIO PROFISSIONAL
-          </span>
+          <span className="subtitulo">PORTFÓLIO PROFISSIONAL</span>
 
           <h1>
             Olá, eu sou <span>Amanda!</span>
           </h1>
 
-          <h2>
-            Bem-vindo ao meu portfólio.
-          </h2>
+          <h2>Bem-vindo ao meu portfólio.</h2>
 
           <p>
-            Este espaço reúne minha trajetória acadêmica,
-            competências, projetos e conhecimentos.
-            Explore as seções e conheça um pouco mais
-            sobre meu desenvolvimento profissional.
+            Este espaço reúne minha trajetória acadêmica, competências, projetos
+            e conhecimentos. Explore as seções e conheça um pouco mais sobre meu
+            desenvolvimento profissional.
           </p>
 
           <div className="texto-destaque">
@@ -52,11 +50,7 @@ function Home() {
         </section>
 
         <section className="info-App">
-          <img
-            src={Foto}
-            alt="Foto da Amanda Ramos"
-            className="foto-perfil"
-          />
+          <img src={Foto} alt="Foto da Amanda Ramos" className="foto-perfil" />
 
           <h1>Amanda Ramos</h1>
 
@@ -98,7 +92,6 @@ function Home() {
             </a>
           </div>
         </section>
-
       </main>
     </div>
   );
