@@ -19,6 +19,26 @@ import { FaGraduationCap } from "react-icons/fa6";
 import { HiOutlineMail } from "react-icons/hi";
 
 function Home() {
+  console.log(
+    "Largura do cartão:",
+    document.querySelector(".info-App")?.getBoundingClientRect().width,
+  );
+
+  console.log(
+    "Flex direction:",
+    getComputedStyle(document.querySelector(".home-layout")).flexDirection,
+  );
+  setTimeout(() => {
+    const layout = document.querySelector(".home-layout");
+    const card = document.querySelector(".info-App");
+
+    alert(
+      "Flex: " +
+        getComputedStyle(layout).flexDirection +
+        "\nLargura do cartão: " +
+        card.getBoundingClientRect().width,
+    );
+  }, 1000);
   const navigate = useNavigate();
   return (
     <div id="App-body">
