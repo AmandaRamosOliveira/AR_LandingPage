@@ -42,19 +42,6 @@ function Home() {
   const navigate = useNavigate();
   return (
     <div id="App-body">
-      <div
-        style={{
-          position: "fixed",
-          top: 10,
-          left: 10,
-          zIndex: 999999,
-          background: "red",
-          color: "white",
-          padding: 10,
-        }}
-      >
-        TESTE MOBILE
-      </div>
       <main className="home-layout">
         <section className="apresentacao">
           <span className="subtitulo">PORTFÓLIO PROFISSIONAL</span>
