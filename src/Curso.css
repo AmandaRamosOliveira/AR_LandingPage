@@ -75,3 +75,85 @@
         padding: 20px;
     }
 }
+@media (min-width: 768px) {
+    .Tela-Cursos {
+        max-width: 1100px;
+        padding: 35px;
+    }
+
+    .Cursos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .card-curso {
+        padding: 15px;
+        border-radius: 12px;
+        background-color: #f8f8ff;
+    }
+
+    .imagem-certificado {
+        max-width: 100%;
+    }
+}
+@media (min-width: 1100px) {
+    .Cursos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media (min-width: 1100px) {
+    .Body-Cursos {
+        min-height: 100vh;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .Tela-Cursos {
+        padding: 20px 30px;
+        min-height: auto;
+    }
+
+    .Tela-Cursos h1 {
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+
+    .Cursos {
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .card-curso {
+        padding: 10px;
+    }
+
+    .card-curso h2 {
+        font-size: 19px;
+        margin: 8px 0;
+    }
+
+    .card-curso h4 {
+        font-size: 15px;
+        margin: 8px 0;
+    }
+
+    .card-curso p {
+        margin: 8px 0;
+    }
+
+    .imagem-certificado {
+        height: 130px;
+    }
+
+    .texto-certificado {
+        padding: 7px;
+        font-size: 13px;
+    }
+
+    .curso-but button {
+        margin-top: 12px;
+        min-height: 45px;
+    }
+}

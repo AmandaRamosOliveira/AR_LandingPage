@@ -10,6 +10,8 @@ import BII from "./assets/BI.png";
 import MEI from "./assets/ME.png";
 import MLI from "./assets/ML.png";
 import CDI from "./assets/CD.png";
+import wordC from "./assets/CertificadoWord.pdf"
+import wordI from "./assets/word.png"
 function Cursos() {
   const navigate = useNavigate();
   const cursos = [
@@ -52,6 +54,14 @@ function Cursos() {
       data: "jul. de 2026 - set. de 2026",
       imagem: MEI,
       certificado: ME,
+    },
+    {
+      id: 6,
+      instituicao: "Fundação Bradesco",
+      nome: "Microsoft Word - Básico",
+      data: "fev. de 2026 - mar. de 2026",
+      imagem: wordI,
+      certificado: wordC,
     },
   ];
   return (

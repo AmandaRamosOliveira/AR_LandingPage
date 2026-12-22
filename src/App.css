@@ -4,6 +4,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
+
 #App-body {
     min-height: 100vh;
     width: 100%;
@@ -263,8 +264,6 @@ body {
         font-size: 19px;
     }
 
-    /* CURRÍCULO */
-
     .curriculo {
         margin-top: 10px;
     }
@@ -359,5 +358,18 @@ body {
 
     .curriculo {
         margin-top: 15px;
+    }
+}
+
+@media (min-width: 651px) {
+    .texto-destaque span {
+        display: inline-block;
+        transform: rotate(-90deg);
+    }
+}
+
+@media (max-width: 650px) {
+    .texto-destaque span {
+        transform: rotate(0deg);
     }
 }
