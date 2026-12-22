@@ -21,10 +21,10 @@ import { HiOutlineMail } from "react-icons/hi";
 function Home() {
   const navigate = useNavigate();
   alert(
-    "Largura da tela: " +
+    "Largura: " +
       window.innerWidth +
-      "\nLargura física: " +
-      window.screen.width,
+      "\nMedia query: " +
+      window.matchMedia("(max-width: 650px)").matches,
   );
   return (
     <div id="App-body">
