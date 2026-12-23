@@ -1,31 +1,17 @@
-* {
-    box-sizing: border-box;
-}
-
-html, body, #root {
-    width: 100%;
-    min-height: 100%;
-    margin: 0;
-}
-
-html, body {
-    overflow-x: hidden;
-}
-body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: Arial, sans-serif;
-}
-
 
 #App-body {
-    min-height: 100vh;
     width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
     box-sizing: border-box;
-    padding: 30px;
+    padding: 12px;
+    overflow: hidden;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     background:
       radial-gradient(circle at 15% 20%, rgba(75, 120, 255, 0.6), transparent 30%),
       radial-gradient(circle at 85% 20%, rgba(165, 105, 255, 0.55), transparent 30%),
@@ -181,23 +167,25 @@ body {
         height: 190px;
     }
 }
-
-
 @media (max-width: 650px) {
     #App-body {
-      width: 100%;
-      max-width: 100%;
-      overflow-x: hidden;
-   }
-
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+    }
+}
+@media (max-width: 650px) {
     .home-layout {
-       width: 100%;
-       max-width: 420px;
-       margin-left: auto;
-       margin-right: auto;
-       box-sizing: border-box;
+      width: 100%;
+      height: 100%;
+      max-height: 100%;
+      max-width: 420px;
+      overflow: hidden;
      }
-
     .info-App {
       width: 100%;
       max-width: 380px;
@@ -208,19 +196,23 @@ body {
 
     #App-body {
       width: 100%;
-      min-height: 100vh;
-      min-height: 100dvh;
-      height: auto;
+      height: 100vh;
+      height: 100dvh;
+      min-height: 0;
       box-sizing: border-box;
       padding: 12px;
-      overflow-x: hidden;
+      overflow: hidden;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
       background:
         radial-gradient(circle at 15% 20%, rgba(75, 120, 255, 0.6), transparent 30%),
         radial-gradient(circle at 85% 20%, rgba(165, 105, 255, 0.55), transparent 30%),
         radial-gradient(circle at 50% 90%, rgba(80, 190, 255, 0.3), transparent 35%),
         #171638;
     }
-
     .home-layout {
         width: 100%;
         height: 100%;
@@ -315,7 +307,74 @@ body {
         font-size: 13px;
     }
 }
+@media (max-width: 360px) {
+    #App-body {
+        padding: 8px;
+    }
 
+    .home-layout {
+        gap: 8px;
+    }
+
+    .apresentacao {
+        padding: 0 3px;
+    }
+
+    .subtitulo {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .apresentacao h1 {
+        font-size: 25px;
+    }
+
+    .apresentacao h2 {
+        font-size: 15px;
+    }
+
+    .apresentacao p {
+        font-size: 11px;
+        line-height: 1.35;
+    }
+
+    .info-App {
+        padding: 9px;
+    }
+
+    .foto-perfil {
+        width: 85px;
+        height: 85px;
+    }
+
+    .info-App h1 {
+        font-size: 19px;
+        margin: 7px 0 10px;
+    }
+
+    .App-botoes {
+        gap: 6px;
+    }
+
+    .App-botoes button {
+        min-height: 42px;
+        padding: 4px;
+        font-size: 11px;
+    }
+
+    .App-botoes button svg {
+        font-size: 17px;
+    }
+
+    .curriculo {
+        margin-top: 8px;
+    }
+
+    .curriculo a {
+        padding: 7px;
+        font-size: 12px;
+    }
+}
 @media (max-width: 650px) and (max-height: 650px) {
     .home-layout {
         gap: 7px;

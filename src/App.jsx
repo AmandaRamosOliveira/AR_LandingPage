@@ -21,17 +21,6 @@ import { HiOutlineMail } from "react-icons/hi";
 function Home() {
   const navigate = useNavigate();
 
-  useEffect(() => {
-    const layout = document.querySelector(".home-layout");
-    const card = document.querySelector(".info-App");
-
-    alert(
-      "Flex: " +
-        getComputedStyle(layout).flexDirection +
-        "\nLargura do cartão: " +
-        card.getBoundingClientRect().width
-    );
-  }, []);
   return (
     <div id="App-body">
       <main className="home-layout">
