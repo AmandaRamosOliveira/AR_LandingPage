@@ -58,3 +58,14 @@
 .Tela-Contato button:hover{
     background: #D6E1FF; 
 }
+@media (max-width: 650px) {
+    .Body-Contato {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+    }
+}
